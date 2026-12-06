@@ -1,0 +1,4 @@
+phone,date,type,item,size,reason,status,credit_note_amount,credit_used
+9876543210,2026-08-10,exchange,Cotton Shirt,L,size too small,done,0,0
+9811122233,2026-10-20,return,Chino Pants,34,size too big,done,1299,0
+9876501234,2026-09-14,return,Polo Tshirt,L,refused at door,done,0,0
